@@ -1,0 +1,1 @@
+import{B as e,z as t}from"./api-client-D5qm49zB.js";var n={all:e(t,`notifications`),attentionRoot:()=>[...n.all,`attention`],attention:e=>[...n.attentionRoot(),e]};export{n as t};

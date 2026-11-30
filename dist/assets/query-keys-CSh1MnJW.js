@@ -1,0 +1,1 @@
+import{B as e,z as t}from"./api-client-D5qm49zB.js";var n={all:e(t,`skills`),listScope:e=>[...n.all,`list`,e],list:(e,t)=>[...n.listScope(e),t??``],detail:(e,t,r)=>[...n.all,`detail`,e,t,r??``],content:(e,t,r)=>[...n.all,`content`,e,t,r??``],shadows:(e,t,r)=>[...n.all,`shadows`,e,t,r??``]};export{n as t};

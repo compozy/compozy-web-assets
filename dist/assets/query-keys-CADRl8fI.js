@@ -1,0 +1,1 @@
+import{B as e,z as t}from"./api-client-D5qm49zB.js";var n={all:e(t,`status`),identity:()=>[...n.all,`identity`],current:()=>[...n.all,`current`]};export{n as t};
