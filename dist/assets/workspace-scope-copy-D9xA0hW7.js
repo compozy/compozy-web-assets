@@ -1,0 +1,1 @@
+var e={allProjects:`All projects`,user:`User`,unknownProject:`Unknown project`,liveOn:`All projects on`,liveOff:`All projects off`,skipOnboarding:`Skip — use my home folder`};function t(e){return`Back to ${e}`}function n(t,n){if(t===`user`)return e.user;let r=n?.trim();return r&&r.length>0?r:`project`}function r(e,t){return n(e.kind,t)}export{r as i,t as n,n as r,e as t};
