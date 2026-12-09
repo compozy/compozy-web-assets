@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime--VnrjFmI.js";import{c as t}from"./react-runtime-BQjCUVjd.js";var n=e(t(),1),r=`use`in n?n.use:void 0,i=n.useLayoutEffect;export{i as n,r as t};

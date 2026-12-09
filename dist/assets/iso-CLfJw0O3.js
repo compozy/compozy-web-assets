@@ -1,0 +1,1 @@
+import{T as e,t}from"./schemas-DVPLkZ0d.js";function n(n){return e(t,n)}export{n as t};

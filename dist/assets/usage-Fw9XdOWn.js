@@ -1,0 +1,1 @@
+import{t as e}from"./os-route-sync-O6Ax_ax2.js";var t=e(`usage`);export{t as component};
