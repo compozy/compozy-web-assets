@@ -1,1 +1,0 @@
-import{B as e,z as t}from"./api-client-D5qm49zB.js";function n(n=t){let r=e(n,`providers`);return{all:r,lists:()=>[...r,`list`],detail:e=>[...r,`detail`,e.trim()],authProbe:e=>[...r,`auth-probe`,e.trim()]}}var r={...n(t),forComputer:n};export{r as t};
