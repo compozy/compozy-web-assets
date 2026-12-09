@@ -1,1 +1,0 @@
-import{a as e}from"./schemas-DVPLkZ0d.js";import{n as t}from"./window-manager-global-shortcut-schema-rDzlf8VI.js";function n(n){return e(t).parse(n)}function r(){return typeof window>`u`?null:window.compozyShell??null}function i(){return r()!==null}export{i as n,n as r,r as t};
