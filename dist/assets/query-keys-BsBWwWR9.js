@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./computer-scope-D4VuN12h.js";var n={all:t(e,`provider-usage`),envelope:e=>[...n.all,`envelope`,e],refresh:e=>[...n.all,`refresh`,e]};export{n as t};

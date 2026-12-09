@@ -1,1 +1,0 @@
-import{U as e,W as t}from"./api-client-D5qm49zB.js";function n(e){let n=e?.search?.computer;return t(typeof n==`string`?n:void 0)}function r(t,n){if(!e(n)||t.length===0)return t;let r=`${n}:`;return t.startsWith(r)?t:`${r}${t}`}function i(e){return r(e.instanceKey??``,n(e.route))}export{i as n,n as r,r as t};

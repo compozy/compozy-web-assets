@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./computer-scope-D4VuN12h.js";var n={all:t(e,`notifications`),attentionRoot:()=>[...n.all,`attention`],attention:e=>[...n.attentionRoot(),e]};export{n as t};

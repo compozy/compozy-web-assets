@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./computer-scope-D4VuN12h.js";var n={all:t(e,`status`),identity:(n=e)=>[...t(n,`status`),`identity`],current:(n=e)=>[...t(n,`status`),`current`]};export{n as t};
