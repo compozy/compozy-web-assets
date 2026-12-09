@@ -1,1 +1,0 @@
-function e(e,t){return{...e,...t.refetchIntervalMs===void 0?{}:{refetchInterval:t.refetchIntervalMs}}}export{e as t};

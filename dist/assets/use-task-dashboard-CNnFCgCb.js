@@ -1,1 +1,0 @@
-import{t as e}from"./useQuery-BJme7u8V.js";import{h as t,t as n}from"./query-options-CSfekbk4.js";import{t as r}from"./task-query-hook-options-DuWu16cn.js";import{n as i}from"./use-profile-read-scope-CbCtbH7y.js";function a(a,o){let s=a===void 0?{}:a,c=o===void 0?{}:o,{params:l}=i();return e(r(n(t(s,l),c.enabled??!0),c))}export{a as t};
