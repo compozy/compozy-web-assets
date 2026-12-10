@@ -1,0 +1,1 @@
+var e=new WeakMap;function t(t,n){e.set(t,n)}function n(t,n){return e.get(t)?.redirect===n}async function r(t,n,r){let i=e.get(t);i?.redirect===n&&(e.delete(t),i.email===r?.toLowerCase()&&await i.run())}export{n,r,t};
