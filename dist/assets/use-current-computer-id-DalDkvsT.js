@@ -1,1 +1,0 @@
-import{a as e}from"./rolldown-runtime--VnrjFmI.js";import{c as t,n}from"./react-runtime-BQjCUVjd.js";import{n as r,s as i}from"./computer-scope-D4VuN12h.js";var a=n(),o=e(t(),1),s=(0,o.createContext)(r);function c(e){let t=(0,a.c)(2),n=(0,o.useContext)(s),r=e??n,c;return t[0]===r?c=t[1]:(c=i(r),t[0]=r,t[1]=c),c}export{s as n,c as t};

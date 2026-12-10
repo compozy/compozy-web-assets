@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime--VnrjFmI.js";import{t}from"./useRouter-CZgvJlkG.js";import{s as n}from"./react-runtime-CFEFVcG4.js";var r=e(n(),1);function i(e){let n=t();return r.useCallback(t=>n.navigate({...t,from:t.from??e?.from}),[e?.from,n])}export{i as t};

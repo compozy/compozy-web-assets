@@ -1,1 +1,0 @@
-import{i as e}from"./-route-preload-CFUKDkJG.js";import{t}from"./query-options-CX0SXBw_.js";function n(n,r={}){return e([n.ensureQueryData(t(r))])}export{n as preloadVaultRoute};

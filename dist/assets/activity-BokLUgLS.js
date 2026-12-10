@@ -1,0 +1,1 @@
+import{t as e}from"./os-route-sync-C8nXa3-I.js";var t=e(`dashboard`);export{t as component};

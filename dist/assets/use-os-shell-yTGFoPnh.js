@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime--VnrjFmI.js";import{s as t}from"./react-runtime-CFEFVcG4.js";import{t as n}from"./os-shell-context-8pCQ8IjV.js";var r=e(t(),1);function i(){let e=(0,r.use)(n);if(e===null)throw Error(`useOsShell requires an <OsShellContext.Provider> above (DesktopShell).`);return e}export{i as t};

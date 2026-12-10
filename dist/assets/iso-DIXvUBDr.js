@@ -1,0 +1,1 @@
+import{E as e,t}from"./schemas-ZaJ_T8ym.js";function n(n){return e(t,n)}export{n as t};

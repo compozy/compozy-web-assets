@@ -1,0 +1,1 @@
+import{_ as e,n as t,v as n}from"./schemas-ZaJ_T8ym.js";var r=t([`registered`,`failed_in_use`,`failed_permission`,`unsupported`]),i=e({command_id:n().trim().min(1),intended_chord:n().trim().min(1),active_chord:n().trim().min(1).optional(),status:r,reason:n().optional(),settings_url:n().optional()}),a=i.extend({status:r.optional()});export{i as n,a as t};

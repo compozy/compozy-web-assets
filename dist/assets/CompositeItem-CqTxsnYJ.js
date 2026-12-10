@@ -1,0 +1,1 @@
+import{l as e,s as t,u as n}from"./button-CrMEMRrK.js";import{t as r}from"./useCompositeItem-wAY6EruL.js";function i(i){let{render:a,className:o,style:s,state:c=n,props:l=e,refs:u=e,metadata:d,stateAttributesMapping:f,tag:p=`div`,...m}=i,{compositeProps:h,compositeRef:g}=r({metadata:d});return t(p,i,{state:c,ref:[g,...u],props:[h,...l,m],stateAttributesMapping:f})}export{i as t};
