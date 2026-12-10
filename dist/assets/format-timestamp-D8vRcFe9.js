@@ -1,0 +1,1 @@
+function e(e){return!Number.isFinite(e)||e<=0?``:new Date(e).toLocaleTimeString([],{hour:`2-digit`,minute:`2-digit`})}function t(e){return!Number.isFinite(e)||e<=0?``:new Date(e).toLocaleString([],{year:`numeric`,month:`short`,day:`numeric`,hour:`2-digit`,minute:`2-digit`,second:`2-digit`})}export{t as n,e as t};
