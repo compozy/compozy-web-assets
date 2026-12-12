@@ -1,1 +1,0 @@
-import{o as e,t}from"./react-runtime-CFEFVcG4.js";import{i as n}from"./pill-D5bWI8pI.js";var r=t(),i=e();function a(){let e=(0,r.c)(1),t;return e[0]===Symbol.for(`react.memo_cache_sentinel`)?(t=(0,i.jsx)(n,{"data-testid":`settings-live-chip`,size:`xs`,tone:`neutral`,children:`Applies now`}),e[0]=t):t=e[0],t}export{a as t};
