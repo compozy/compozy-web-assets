@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime--VnrjFmI.js";import{f as t,v as n}from"./useBaseQuery-DVL_kPAB.js";import{s as r}from"./react-runtime-CFEFVcG4.js";var i=e(r(),1);function a(e,r){let a=n(r),o=a.getQueryCache();return i.useSyncExternalStore(i.useCallback(e=>t(e=>o.subscribe(e),e),[o]),()=>a.isFetching(e),()=>a.isFetching(e))}export{a as t};
