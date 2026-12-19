@@ -1,1 +1,0 @@
-import{t as e}from"./xstate-store-react-BH1VQ4ao.js";import{t}from"./use-os-shell-yTGFoPnh.js";function n(n,r){let{projection:i}=t();return e(i,n,r)}export{n as t};

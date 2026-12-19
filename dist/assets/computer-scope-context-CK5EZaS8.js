@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime--VnrjFmI.js";import{s as t}from"./react-runtime-CFEFVcG4.js";import{n}from"./computer-scope-D4VuN12h.js";var r=(0,e(t(),1).createContext)(n);export{r as t};

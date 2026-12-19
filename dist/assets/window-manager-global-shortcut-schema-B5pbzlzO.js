@@ -1,0 +1,1 @@
+import{r as e,v as t,y as n}from"./ticketed-event-source-ksfeZGNN.js";var r=e([`registered`,`failed_in_use`,`failed_permission`,`unsupported`]),i=t({command_id:n().trim().min(1),intended_chord:n().trim().min(1),active_chord:n().trim().min(1).optional(),status:r,reason:n().optional(),settings_url:n().optional()}),a=i.extend({status:r.optional()});export{i as n,a as t};
