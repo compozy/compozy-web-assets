@@ -1,1 +1,0 @@
-import{a as e}from"./-route-preload-DQ7u22ya.js";import{n as t}from"./query-options-DG7EuVju.js";function n(n,r={}){return e([n.ensureQueryData(t(r))])}export{n as preloadVaultRoute};
