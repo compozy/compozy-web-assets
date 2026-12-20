@@ -1,0 +1,1 @@
+import{D as e,n as t}from"./ticketed-event-source-Dmw60Vnc.js";function n(n){return e(t,n)}export{n as t};

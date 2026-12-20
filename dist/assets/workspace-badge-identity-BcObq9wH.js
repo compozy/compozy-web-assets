@@ -1,0 +1,1 @@
+import{t as e}from"./locale-XWQrBcz2.js";import{d as t}from"./destination-Dh3Hyz3_.js";import{n}from"./workspace-scope-copy-C0ce9hQX.js";function r(r,i,a=e()){let o=t(r);return o.kind===`user`?{kind:`user`,name:n(a).user}:{kind:`project`,name:i.get(o.workspaceId)??o.workspaceId}}function i(t=e()){return{kind:`unknown`,name:n(t).unknownProject}}export{r as n,i as t};

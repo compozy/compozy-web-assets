@@ -1,1 +1,0 @@
-import{D as e,n as t}from"./ticketed-event-source-BgbI3sgk.js";function n(n){return e(t,n)}export{n as t};
