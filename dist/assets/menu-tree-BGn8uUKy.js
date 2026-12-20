@@ -1,0 +1,1 @@
+function e(t){let n=[];for(let r of t)if(r.kind===`sub`||r.kind===`group`){let t=e(r.children);t.length>0&&n.push({...r,children:t})}else(r.kind!==`separator`||n.length!==0&&n.at(-1)?.kind!==`separator`)&&n.push(r);for(;n.at(-1)?.kind===`separator`;)n.pop();return n}export{e as t};
