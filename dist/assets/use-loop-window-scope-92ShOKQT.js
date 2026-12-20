@@ -1,1 +1,0 @@
-import{t as e}from"./react-runtime-CFEFVcG4.js";import{l as t}from"./destination-Dh3Hyz3_.js";import{n,r}from"./use-window-data-workspace-CUxL5Ydb.js";var i=e();function a(){let e=(0,i.c)(6),a=r(),o=n(),s;e[0]===a?s=e[1]:(s=t(a),e[0]=a,e[1]=s);let c;return e[2]!==a||e[3]!==o||e[4]!==s?(c={scope:a,workspaceId:s,search:o},e[2]=a,e[3]=o,e[4]=s,e[5]=c):c=e[5],c}export{a as t};

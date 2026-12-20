@@ -1,1 +1,0 @@
-function e(e){return`${e} session${e===1?``:`s`} working`}export{e as t};

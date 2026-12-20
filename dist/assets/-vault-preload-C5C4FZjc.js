@@ -1,0 +1,1 @@
+import{a as e}from"./-route-preload-B3t9LNXg.js";import{n as t}from"./query-options-BbaMLic8.js";function n(n,r={}){return e([n.ensureQueryData(t(r))])}export{n as preloadVaultRoute};

@@ -1,0 +1,1 @@
+function e(e,t,n){return e===void 0?t({},{locale:n}):e}export{e as t};

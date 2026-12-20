@@ -1,0 +1,1 @@
+import{o as e}from"./react-runtime-CFEFVcG4.js";var t=e();function n(e,n){let[r,i]=e(`￼`).split(`￼`);return(0,t.jsxs)(t.Fragment,{children:[r,n,i]})}export{n as t};
