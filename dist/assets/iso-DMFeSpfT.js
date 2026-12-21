@@ -1,0 +1,1 @@
+import{D as e,n as t}from"./ticketed-event-source-rfSCsfS4.js";function n(n){return e(t,n)}export{n as t};
