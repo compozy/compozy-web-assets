@@ -1,0 +1,1 @@
+import{t as e}from"./locale-ChMxLHhE.js";import{_o as t,vo as n}from"./workspace-Byb16ikv.js";function r(r,i=e()){return r===1?n({},{locale:i}):t({count:r},{locale:i})}export{r as t};

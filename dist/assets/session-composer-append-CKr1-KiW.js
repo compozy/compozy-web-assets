@@ -1,0 +1,2 @@
+import{t as e}from"./session-composer-arrivals-store-Moix_xNR.js";import{t}from"./session-store-Dts9N9yF.js";import{It as n}from"./query-options-DaI5U4bS.js";import{i as r}from"./session-side-Bd010BwE.js";function i(e,r,i){t.trigger.composerTextAppended({sessionId:n({id:e,computerId:r}),text:i})}function a(e,t){return`${r(e.trim().replace(/\r\n?/g,`
+`))}\n\n${t}`}function o(t,r,i){e.trigger.arrived({sessionId:n({id:t,computerId:r}),arrival:i})}export{o as n,a as r,i as t};

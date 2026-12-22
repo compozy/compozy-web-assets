@@ -1,1 +1,0 @@
-import{t as e}from"./locale-XWQrBcz2.js";function t(t,n=e()){return!Number.isFinite(t)||t<=0?``:new Date(t).toLocaleTimeString(n,{hour:`2-digit`,minute:`2-digit`})}function n(e,t){return!Number.isFinite(e)||e<=0?``:new Date(e).toLocaleString(t,{year:`numeric`,month:`short`,day:`numeric`,hour:`2-digit`,minute:`2-digit`,second:`2-digit`})}export{n,t};
