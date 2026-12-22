@@ -1,0 +1,1 @@
+import{s as e}from"./button-D070pNL9.js";function t(t){return e(t.defaultTagName??`div`,t,t)}export{t};

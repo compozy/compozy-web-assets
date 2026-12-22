@@ -1,0 +1,1 @@
+import{o as e,t}from"./react-runtime-CFEFVcG4.js";import{n,t as r}from"./pdf-worker-BdKNHtio.js";var i=t(),a=e();function o(e){let t=(0,i.c)(4),{url:o,title:s,fallback:c}=e,l;return t[0]!==c||t[1]!==s||t[2]!==o?(l=(0,a.jsx)(n,{url:o,workerFactory:r,title:s,fallback:c,"data-testid":`file-viewer-pdf`}),t[0]=c,t[1]=s,t[2]=o,t[3]=l):l=t[3],l}export{o as FilePdfView};

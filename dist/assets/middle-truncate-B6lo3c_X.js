@@ -1,0 +1,1 @@
+function e(e,t,n){let r=[...e];if(r.length<=t)return e;let i=Math.min(n,t-2),a=t-1-i;return`${r.slice(0,a).join(``)}…${r.slice(r.length-i).join(``)}`}export{e as t};

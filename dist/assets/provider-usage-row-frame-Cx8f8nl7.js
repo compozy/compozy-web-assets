@@ -1,0 +1,1 @@
+var e=`flex flex-col gap-0.5`,t=`@container/usage-row flex min-w-0 flex-col rounded-lg`,n=`flex min-h-9 w-full min-w-0 items-center gap-2 rounded-lg px-2 py-1.5`;export{t as n,n as r,e as t};

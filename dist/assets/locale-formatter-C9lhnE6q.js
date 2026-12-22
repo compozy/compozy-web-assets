@@ -1,0 +1,1 @@
+import{t as e}from"./locale-XWQrBcz2.js";function t(t,n){let r=new Map;return(i=e())=>{let a=r.get(i);if(a)return a;let o=new t(i,n);return r.set(i,o),o}}export{t};
