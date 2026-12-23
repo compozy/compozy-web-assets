@@ -1,0 +1,1 @@
+var e=0;function t(){return e+=1}function n(e,n,r,i){return{kind:`file`,path:e,...n===void 0?{}:{line:n},...r?{find:r}:{},...i===void 0?{}:{column:i},nonce:t()}}function r(e){return{kind:`outside`,path:e,nonce:t()}}function i(e){return{kind:`directory`,path:e,nonce:t()}}export{n,r,i as t};
