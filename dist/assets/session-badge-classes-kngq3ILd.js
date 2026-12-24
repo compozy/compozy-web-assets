@@ -1,0 +1,1 @@
+import{t as e}from"./locale-ChMxLHhE.js";import{et as t}from"./session-process-choice-BHlM4nVM.js";var n={neutral:`text-subtle`,brand:`text-brand-strong`,attn:`text-attn`,success:`text-success`,warning:`text-warning`,destructive:`text-destructive`,info:`text-info`};function r(r,i,a=e()){return n[t(r,i,a).tone]}export{r as n,n as t};
