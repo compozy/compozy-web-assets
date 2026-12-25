@@ -7,9 +7,9 @@ import "embed"
 const DistDir = "dist"
 
 const (
-	BuildDigest = "1ad0614f0d8e70a7ebe8f3f330bcd106d3771db5dbf317322a0d2977bc8b8680"
+	BuildDigest = "f72cd5690ff62d9f2d1344dec51419b1ac8fb72a8813c0d39ffc64213e0e662c"
 	SourceRepository = "github.com/compozy/compozy"
-	SourceCommit = "aca1235e32807bcf0cb384271eb7c9b61df8f209"
+	SourceCommit = "64d940285fc3cd1dec9369734a5d65f70485ad6b"
 )
 
 // DistFS embeds the generated production CompozyOS web UI bundle.
