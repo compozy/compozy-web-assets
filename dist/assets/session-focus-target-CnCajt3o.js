@@ -1,1 +1,0 @@
-var e={composer:`session-composer`,permissionAllowOnce:`permission-allow-once`};function t(t,n){let r=t?.querySelector(`[data-focus-target="${e[n]}"]`)??null;return r?.querySelector(`[contenteditable="true"]`)??r}export{t as n,e as t};

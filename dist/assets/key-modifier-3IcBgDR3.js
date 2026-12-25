@@ -1,0 +1,1 @@
+function e(e){return e.altKey||e.ctrlKey||e.metaKey||e.shiftKey}export{e as t};

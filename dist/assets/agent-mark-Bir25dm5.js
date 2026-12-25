@@ -1,1 +1,0 @@
-import{o as e,t}from"./react-runtime-CFEFVcG4.js";import{t as n}from"./agent-avatar-B6GKs3zK.js";import{r}from"./profile-identity-D7kSeGTu.js";var i=t(),a=e();function o(e){let t=(0,i.c)(2),o;return t[0]===e?o=t[1]:(o=(0,a.jsx)(n,{spriteUrl:r,...e}),t[0]=e,t[1]=o),o}export{o as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./locale-ChMxLHhE.js";import{Bh as t}from"./files-window-openers-store-BZY1kt3y.js";var n={neutral:`text-subtle`,brand:`text-brand-strong`,attn:`text-attn`,success:`text-success`,warning:`text-warning`,destructive:`text-destructive`,info:`text-info`};function r(r,i,a=e()){return n[t(r,i,a).tone]}export{r as n,n as t};

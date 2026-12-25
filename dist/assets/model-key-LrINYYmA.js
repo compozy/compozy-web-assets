@@ -1,1 +1,0 @@
-function e(e,t){return`${e.length}${e}${t}`}export{e as t};
