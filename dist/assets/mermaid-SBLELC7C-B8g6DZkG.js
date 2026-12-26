@@ -1,1 +1,0 @@
-export{g as Mermaid}from"./avatar-QgFjm6aV.js";

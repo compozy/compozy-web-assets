@@ -1,0 +1,1 @@
+import{c as e}from"./index-oNeDTArc.js";import{n as t}from"./query-options-Cyim-JOT.js";function n(n,r={}){return e([n.ensureQueryData(t(r))])}export{n as preloadVaultRoute};
