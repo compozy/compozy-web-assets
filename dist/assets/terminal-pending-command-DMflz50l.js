@@ -1,0 +1,1 @@
+import{s as e}from"./computer-scope-D4VuN12h.js";var t=new Map;function n(t,n){return`${e(t)}\0${n}`}function r(e,r,i){let a=i.trim();r.trim()!==``&&a!==``&&t.set(n(e,r),a)}function i(e,r){let i=n(e,r),a=t.get(i)??null;return a!==null&&t.delete(i),a}export{i as n,r as t};

@@ -1,0 +1,1 @@
+import{r as e}from"./dist-CHGUq-8O.js";function t(t){return e(t.defaultTagName??`div`,t,t)}export{t};

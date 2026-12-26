@@ -1,0 +1,5 @@
+import{t as e}from"./marked.esm-iWstec1s.js";var t={gfm:!0},n=/^<br\s*\/?>$/i,r=/&(?:#[0-9]{1,7}|#[xX][0-9a-fA-F]{1,6}|[A-Za-z][A-Za-z0-9]*);/g;function i(e){if(!e.includes(`&`)||typeof document>`u`)return e;let t=document.createElement(`textarea`);return e.replace(r,e=>(t.innerHTML=e,t.value))}function a(e){return(e??[]).map(e=>{switch(e.type){case`codespan`:case`escape`:return e.text;case`br`:return`
+`;case`html`:return n.test(e.raw.trim())?`
+`:``;case`text`:return`tokens`in e&&e.tokens?a(e.tokens):i(e.text);default:return`tokens`in e&&e.tokens?a(e.tokens):`text`in e?String(e.text):e.raw}}).join(``)}function o(e){return e.flatMap(e=>{switch(e.type){case`space`:case`hr`:return[];case`list`:return e.items.flatMap(e=>o(e.tokens));case`blockquote`:return o(e.tokens);case`html`:return[];case`code`:return String(e.text).split(`
+`);case`table`:{let t=e;return[t.header,...t.rows].map(e=>e.map(e=>a(e.tokens)).join(` · `))}default:return`tokens`in e&&e.tokens?a(e.tokens).split(`
+`):[e.raw]}})}function s(n){return o(e.lex(n,t)).flatMap(e=>{let t=e.replace(/\s+/g,` `).trim();return t===``?[]:[t]})}export{s as laterReasonLines};

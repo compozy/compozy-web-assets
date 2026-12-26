@@ -1,0 +1,1 @@
+function e(e){return e.altKey||e.metaKey===e.ctrlKey||!(/^[a-z]$/i.test(e.key)?e.key.toLowerCase()===`g`:e.code===`KeyG`)?null:e.shiftKey?-1:1}export{e as t};
