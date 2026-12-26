@@ -1,1 +1,0 @@
-export{i as browserQueries}from"./query-options-DqlA2TS5.js";
