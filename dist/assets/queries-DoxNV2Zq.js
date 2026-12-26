@@ -1,1 +1,0 @@
-export{i as browserQueries}from"./query-options-D2_XS-ty.js";

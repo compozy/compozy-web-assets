@@ -1,1 +1,0 @@
-import{t as e}from"./react-runtime-CFEFVcG4.js";import{Zt as t,_n as n}from"./_app-kISbBQ-e.js";var r=e();function i(){let e=(0,r.c)(2),i=n(),a;if(e[0]!==i.data?.providers){a=new Map;for(let e of i.data?.providers??[]){let n=t(e);n.needs_auth&&!n.disabled&&a.set(n.id,n.name)}e[0]=i.data?.providers,e[1]=a}else a=e[1];return a}export{i as t};

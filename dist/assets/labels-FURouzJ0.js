@@ -1,1 +1,0 @@
-import{t as e}from"./locale-ChMxLHhE.js";import{Co as t,wo as n}from"./workspace-90D2TX-z.js";function r(r,i=e()){return r===1?n({},{locale:i}):t({count:r},{locale:i})}export{r as t};
