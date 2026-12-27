@@ -1,0 +1,1 @@
+import{t as e}from"./sonner-toast-TygL3h3P.js";function t({message:t,tone:n,action:r,durationMs:i}){return r===void 0&&i===void 0?e[n](t):e[n](t,{...r===void 0?{}:{action:r},...i===void 0?{}:{duration:i}})}function n(t){e.dismiss(t)}export{t as n,n as t};
