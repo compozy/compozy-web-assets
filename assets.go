@@ -9,7 +9,7 @@ const DistDir = "dist"
 const (
 	BuildDigest = "dfc6745d96d790c1349f164b46b28b3492a0f82504efa8ae0c3815be6c686a38"
 	SourceRepository = "github.com/compozy/compozy"
-	SourceCommit = "18bab5c731597115d3a2817e28caccd9d845b769"
+	SourceCommit = "b7fddab174e23eb514cdc1b93ab9e93a2e40e32b"
 )
 
 // DistFS embeds the generated production CompozyOS web UI bundle.
