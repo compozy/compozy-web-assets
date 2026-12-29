@@ -1,0 +1,1 @@
+var e=e=>e.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,` `);function t({name:t,model:n}){return!n||e(t).includes(e(n))?null:n}export{t};

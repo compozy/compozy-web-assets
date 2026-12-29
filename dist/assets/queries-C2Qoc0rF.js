@@ -1,0 +1,1 @@
+export{i as browserQueries}from"./query-options-B9JHAwj7.js";

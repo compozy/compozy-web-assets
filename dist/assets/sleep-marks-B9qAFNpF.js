@@ -1,0 +1,1 @@
+import{o as e,t}from"./react-runtime-CFEFVcG4.js";var n=t(),r=e();function i(){let e=(0,n.c)(1),t;return e[0]===Symbol.for(`react.memo_cache_sentinel`)?(t=(0,r.jsxs)(`svg`,{"aria-hidden":`true`,className:`fv-zz`,viewBox:`0 0 28 28`,children:[(0,r.jsx)(`path`,{d:`M3 15h8l-8 9h8`}),(0,r.jsx)(`path`,{d:`M15 5h7l-7 8h7`})]}),e[0]=t):t=e[0],t}export{i as t};

@@ -1,0 +1,1 @@
+@keyframes agent-look-roll{0%{opacity:.4;rotate:-14deg;scale:.86}60%{opacity:1;rotate:4deg;scale:1.04}to{rotate:0deg;scale:1}}@media (prefers-reduced-motion:no-preference){.agent-look-roll{animation:.36s cubic-bezier(.2,.9,.3,1) agent-look-roll}}
