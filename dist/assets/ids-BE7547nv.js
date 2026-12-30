@@ -1,1 +1,0 @@
-var e=`seat:`,t=`group:`;function n(t){return`${e}${t}`}function r({id:e,alwaysOn:t}){return t?.agentId??e}function i(t){return t.startsWith(e)?t.slice(5):t}function a(e){return`${t}done:${e}`}function o(e){return`${t}more:${e}`}function s(e){return e.startsWith(`${t}done:`)?`done`:e.startsWith(`${t}more:`)?`more`:null}export{n as a,r as i,s as n,i as o,o as r,a as t};
