@@ -1,0 +1,1 @@
+export{i as browserQueries}from"./query-options-BX9-TJd0.js";

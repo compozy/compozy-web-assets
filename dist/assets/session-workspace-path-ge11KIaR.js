@@ -1,0 +1,1 @@
+import{a as e}from"./destination-Dh3Hyz3_.js";import{o as t}from"./computer-scope-D4VuN12h.js";function n(t){return t.trim()===``?e:t}function r(e,n){let r=e?.workspace_id?.trim()??``;return t(e?.computerId)?r:r||n}export{n,r as t};

@@ -1,0 +1,1 @@
+import{a as e}from"./destination-Dh3Hyz3_.js";function t(t){let n=t.desktopWorkspaceId;return n?n===`user`?{ownerWorkspaceId:``,proofSelector:e,accepts:e=>e===``,bindsInPlace:!1}:n===`global`?{ownerWorkspaceId:n,proofSelector:null,accepts:()=>!0,bindsInPlace:!0}:{ownerWorkspaceId:n,proofSelector:n,accepts:e=>e===n,bindsInPlace:!1}:null}export{t};
