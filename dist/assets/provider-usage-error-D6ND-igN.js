@@ -1,0 +1,1 @@
+var e=class extends Error{status;code;constructor(e,t,n){super(e),this.status=t,this.code=n,this.name=`ProviderUsageApiError`}get unreachable(){return this.status===0}};export{e as t};

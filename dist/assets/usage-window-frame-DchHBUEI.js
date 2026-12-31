@@ -1,0 +1,1 @@
+var e=`mx-auto flex min-h-0 w-full max-w-352 flex-1 flex-col`;export{e as t};

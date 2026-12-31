@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./computer-scope-D4VuN12h.js";var n={all:t(e,`provider-usage`),envelope:e=>[...n.all,`envelope`,e],accountNames:(e,t,r)=>[...n.all,`account-names`,e,t,r],proxies:()=>[...n.all,`proxy`],proxy:e=>[...n.all,`proxy`,e],proxyCheck:()=>[...n.all,`proxy-check`],refresh:e=>[...n.all,`refresh`,e]};export{n as t};
