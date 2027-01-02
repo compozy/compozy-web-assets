@@ -1,0 +1,1 @@
+var e=[`interruption_too_old`,`operator_stop`,`crash_loop`,`attempt_limit`,`disabled`,`archived`,`permissions_changed`,`directory_missing`,`worktree_missing`,`provider_unavailable`,`question_expired`,`continuation_failed`];function t(t){return e.find(e=>e===t)??`unknown`}export{t};
