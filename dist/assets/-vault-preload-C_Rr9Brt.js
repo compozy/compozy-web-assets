@@ -1,0 +1,1 @@
+import{c as e}from"./index-CT3c_gdv.js";import{n as t}from"./query-options-Bd_LbuR-.js";function n(n,r={}){return e([n.ensureQueryData(t(r))])}export{n as preloadVaultRoute};

@@ -1,1 +1,0 @@
-import{c as e}from"./index-D7m72vP1.js";import{n as t}from"./query-options-ZFOE-2in.js";function n(n,r={}){return e([n.ensureQueryData(t(r))])}export{n as preloadVaultRoute};
