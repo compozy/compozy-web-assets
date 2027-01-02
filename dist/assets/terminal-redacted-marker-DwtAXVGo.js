@@ -1,0 +1,1 @@
+import{t as e}from"./locale-ChMxLHhE.js";import{dx as t,fx as n}from"./index-B9bq4GK2.js";function r(r,i=e()){return r===1?t({characters:r},{locale:i}):n({characters:r},{locale:i})}export{r as t};
