@@ -1,0 +1,1 @@
+function e(e){let{native_apps_enabled:t,native_apps_operator_quiet:n,native_apps_action_timeout:r,...i}=e;return i}export{e as t};

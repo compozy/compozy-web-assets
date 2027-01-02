@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./computer-scope-D4VuN12h.js";function n(n=e){let r=t(n,`providers`);return{all:r,lists:e=>e?[...r,`list`,e]:[...r,`list`],detail:e=>[...r,`detail`,e.trim()],authProbe:e=>[...r,`auth-probe`,e.trim()]}}var r={...n(e),forComputer:n};export{r as t};

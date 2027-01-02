@@ -1,1 +1,0 @@
-import{Lr as e,l as t,vt as n}from"./icons-BJ-A7Uss.js";var r={schedule:e,event:n,webhook:t};export{r as t};

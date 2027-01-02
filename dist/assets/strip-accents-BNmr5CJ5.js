@@ -1,0 +1,1 @@
+var e=/[\u0300-\u036f]|[\u1ab0-\u1aff]|[\u1dc0-\u1dff]/g;function t(t){return t.normalize(`NFD`).replace(e,``)}export{t};
